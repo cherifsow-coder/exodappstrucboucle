@@ -6,6 +6,8 @@ int main() {
     int somme_negatifs = 0;
     float moy;
 
+    //controler la saisie pour avoir un nombre positif
+
     do {
         printf("Entrer le nombre d'entiers : ");
         scanf("%d", &N);
